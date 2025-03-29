@@ -19,6 +19,8 @@ go run -ldflags="-extldflags=-Wl,-ld_classic,-no_warn_duplicate_libraries,-v" .
 
 ***
 
+komentar korisnika sa redita (Sequoia 15, M1):
+
 I da, jos jedna napomena, `go build` mi nije prosao sa kloniranim repoom, ali jeste kad sam odradio obican Download repoa ( < > Code -> Download ZIP opcija na GitHubu).
 
 Koliko sam video, bio je neki error vezan za VCS stamping, I ako je suditi po resenjima sa neta, moguce ga je zaobici sa nekim flagom, ali nisam probao iskreno, jer mi je prosla ova druga opcija. 
