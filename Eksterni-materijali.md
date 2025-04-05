@@ -18,6 +18,8 @@
  + [golksd](https://github.com/dkozic/golksd) stariji čitač ličnih i saobraćajnih napisan u Golangu.
  + [LakatosCRSolution](https://github.com/MrMilanP/LakatosCRSolution) .NET 8 rešenje za čitanje ličnih, saobraćajnih i zdravstvenih
 
+ + [srb-id-pkcs11] open source PKCS11 modul 
+
 ## Drugi softver za pametne kartice
 
  + [OpenSC](https://github.com/OpenSC/OpenSC)
@@ -25,4 +27,5 @@
 
 ## Ostalo
 
+ + [Wiki](https://github.com/grakic/jfreesteel/wiki) JFreesteel projekta 
  + [Complete list of APDU responses](https://www.eftlab.com/knowledge-base/complete-list-of-apdu-responses)
