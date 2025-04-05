@@ -17,8 +17,7 @@
  + [mup-rs-api-delphi](https://github.com/obucina/mup-rs-api-delphi), [BashChelik](https://github.com/neman/BashChelik) i [Saobracajna.NET](https://github.com/clearpath/Saobracajna.NET) wraperi u različitim jezicima za zvanične MUP-ove biblioteke (sličnost u nazivu sa jednom od biblioteka je slučajna).
  + [golksd](https://github.com/dkozic/golksd) stariji čitač ličnih i saobraćajnih napisan u Golangu.
  + [LakatosCRSolution](https://github.com/MrMilanP/LakatosCRSolution) .NET 8 rešenje za čitanje ličnih, saobraćajnih i zdravstvenih
-
- + [srb-id-pkcs11] open source PKCS11 modul 
+ + [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) open source PKCS11 modul za lične karte
 
 ## Drugi softver za pametne kartice
 
