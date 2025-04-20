@@ -17,6 +17,8 @@
  + [mup-rs-api-delphi](https://github.com/obucina/mup-rs-api-delphi), [BashChelik](https://github.com/neman/BashChelik) i [Saobracajna.NET](https://github.com/clearpath/Saobracajna.NET) wraperi u različitim jezicima za zvanične MUP-ove biblioteke (sličnost u nazivu sa jednom od biblioteka je slučajna).
  + [golksd](https://github.com/dkozic/golksd) stariji čitač ličnih i saobraćajnih napisan u Golangu.
  + [LakatosCRSolution](https://github.com/MrMilanP/LakatosCRSolution) .NET 8 rešenje za čitanje ličnih, saobraćajnih i zdravstvenih
+ + [Mitro Celik Core](https://gitlab.com/wolf.group/mitro.celikcore)
+ + [DirectCelik](https://github.com/djordjermus/DirectCelik) c# library for consuming `CelikApi.dll`
  + [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) open source PKCS11 modul za lične karte
 
 ## Drugi softver za pametne kartice
@@ -28,3 +30,4 @@
 
  + [Wiki](https://github.com/grakic/jfreesteel/wiki) JFreesteel projekta 
  + [Complete list of APDU responses](https://www.eftlab.com/knowledge-base/complete-list-of-apdu-responses)
+ + [ASN.1 decoder](https://lapo.it/asn1js/)
