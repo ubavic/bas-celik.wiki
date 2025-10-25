@@ -6,15 +6,15 @@ Svaki izdavač tokena izdaje i pkcs11 modul za taj token. Bez PKCS11 modula koji
 
 |         | windows | linux | macos |
 |---------|---------|-------|-------|
-| MUP     | ✅      |       |       |
+| MUP     | ✅      | 🟨    | 🟨    |
 | PKS     | ✅      |       |       |
 | Pošta   | ✅      | ✅    | ✅    |
 | Halcom  | ✅      |       | ✅    |
 | E-smart | ✅      | ✅    | ✅    |
 
-Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanje do pkcs11 modula konfigurišu. Pri prvoj aktivaciji Smartbox moda u Baš Čeliku, ove putanje će biti postavljene na podrazumevane vrednosti, ali se mogu naknadno izmeniti.
+🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) je (nezvaničan) PKCS11 modul otvorenog koda za MUP-ove sertifikate (sertifikate sa lične karte).
 
-Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) se bavi razvojem PKCS11 modula otvorenog koda za MUP-ove sertifikate (sertifikate sa lične karte).
+Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanje do pkcs11 modula konfigurišu. Pri prvoj aktivaciji Smartbox moda u Baš Čeliku, ove putanje će biti postavljene na podrazumevane vrednosti, ali se mogu naknadno izmeniti.
 
 > [!CAUTION]
 > Baš Čelik je za sada testiran samo sa MUP-ovim sertifikatom. Kako je i navedeno u licenci programa, autor Baš Čelik programa ne pruža
