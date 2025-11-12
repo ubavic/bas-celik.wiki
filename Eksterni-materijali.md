@@ -20,6 +20,7 @@
  + [Mitro Celik Core](https://gitlab.com/wolf.group/mitro.celikcore)
  + [DirectCelik](https://github.com/djordjermus/DirectCelik) c# library for consuming `CelikApi.dll`
  + [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) open source PKCS11 modul za lične karte
+ + [NexuAPR-MUP-macOS](https://github.com/lukapaunovic/NexuAPR-MUP-macOS) macOS verzija Nexu aplikacije prilagođena za rad sa MUP sertifikatima
 
 ## Drugi softver za pametne kartice
 
