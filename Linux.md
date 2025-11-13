@@ -4,7 +4,7 @@ Za Linux operativni sistem su dostupne verzije sa i bez grafičkog interfejsa. V
 
 ## Instalacija
 
-Za verzije grafičkog interfejsa, dovoljno je preuzeti datoteku sa releases stranice, i omogućiti izvršavanje datoteke. Postupak je opisan na [*Exporting Data from a Serbian Residence Permit Card to PDF on Linux*](https://blog.rezvov.com/exporting-data-from-a-serbian-residence-permit-card-to-pdf-on-linux/)
+Za verzije bez grafičkog interfejsa, dovoljno je preuzeti datoteku sa releases stranice, i omogućiti izvršavanje datoteke. Postupak je opisan na [*Exporting Data from a Serbian Residence Permit Card to PDF on Linux*](https://blog.rezvov.com/exporting-data-from-a-serbian-residence-permit-card-to-pdf-on-linux/)
 
 Verzija sa grafičkim interfejsom se distribuira kao `xz` arhiva unutar koje se nalazi izvršni fajl i desktop datoteke (ikonica itd). Za pokretanje programa je dovoljno raspakovati `xz` datoteku a zatim pokrenuti datoteku koja se nalazi u `usr/local/bin` direktorijumu unutar raspakovanog direktorijuma.
 
