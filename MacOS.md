@@ -1,6 +1,8 @@
 ## Izvršne datoteke za macOS
 
-Kako macOS ne dozvoljava (jednostavno) pokretanje izvršnih datoteka koje nisu potpisane sa sertifikatom izdatog od Apple-a, nema mnogo smisla pružati izvršne datoteke za mac. Korisnici Apple uređaja moraju sami instalirati Go (prema uputstvu sa [zvaničnog sajta](https://go.dev/doc/install)), a zatim kompajlirati Baš Čelik. 
+macOS ne dozvoljava (jednostavno) pokretanje izvršnih datoteka koje nisu potpisane sa sertifikatom izdatog od Apple-a. Pri prvom pokretanju Baš Čelika, aplikacija neće biti pokrenuta, a pojaviće se upozorenje. U podešavanjima (_System Settings, Privacy & Security_) potrebno je dozvoliti pokretanje Baš Čelika (_Open Anyway_). [support.apple.com](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac)
+
+## Kompajliranje na macOS-u
 
 Projekat možete iskompajlirati u nekoliko koraka:
 
@@ -11,7 +13,7 @@ Projekat možete iskompajlirati u nekoliko koraka:
 5. Pokrenite [instrukcije za kompajliranje](https://github.com/ubavic/bas-celik?tab=readme-ov-file#kompilacija) navedene u README datoteci (`go mod download` a zatim `go build -v`).
 6. U folderu gde se nalazi kod pojaviće se izvršna datoteka koja se može pokrenuti prostim klikom. Izvršna datoteka se može prebaciti u direktorijum koji više odgovara, a folder sa kodom se može obrisati.
 
-## Specifičnosti vezane za kompajliranje
+### Specifičnosti vezane za kompajliranje
 
 Ukoliko se pojavi greška `ld: warning: ignoring duplicate libraries: '-lobjc'`, potrebno je iskompajlirati sa 
 
