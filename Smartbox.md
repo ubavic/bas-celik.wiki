@@ -20,7 +20,7 @@ Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanj
 > Baš Čelik je za sada testiran samo sa MUP-ovim sertifikatom. Kako je i navedeno u licenci programa, autor Baš Čelik programa ne pruža
 > bilo kakvu garanciju o funkcionisanju programa. Pažljivo testirajte logovanje na portal ePoreza (najbolje je da se prvo ulogujete sa nekim od zvaničnih metoda).
 
-### Putanje do biblioteka
+## Putanje do biblioteka
 
 Na Unix sistemima, putanje do PKCS modula najbolje je navesti apsolutnom putanjom (`/`...) ili relativno u odnosu na direktorijum gde se nalazi BašČelik (`./`...). Ako se biblioteka navede samo imenom (npr. `libsrb-id-pkcs11.so`) onda takvu datoteku treba smestiti na lokaciju gde će je [`dlopen`](https://man7.org/linux/man-pages/man3/dlopen.3.html) pronaći.
 
