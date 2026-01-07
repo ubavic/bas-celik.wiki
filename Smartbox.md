@@ -22,7 +22,7 @@ Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanj
 
 ### Putanje do biblioteka
 
-Na Unix sistemima, putanje do PKCS modula najbolje je navesti apsolutnom putanjom (`/`...) ili relativno u odnosu na direktorijum gde se nalazi BašČelik (`./`...). Ako se biblioteka navede samo imenom (npr. `libsrb-id-pkcs11.so`) onda takvu datoteku treba smestiti na lokaciju gde će ![`dlopen`](https://man7.org/linux/man-pages/man3/dlopen.3.html) pronaći.
+Na Unix sistemima, putanje do PKCS modula najbolje je navesti apsolutnom putanjom (`/`...) ili relativno u odnosu na direktorijum gde se nalazi BašČelik (`./`...). Ako se biblioteka navede samo imenom (npr. `libsrb-id-pkcs11.so`) onda takvu datoteku treba smestiti na lokaciju gde će [`dlopen`](https://man7.org/linux/man-pages/man3/dlopen.3.html) pronaći.
 
 ## Sniffer
 
