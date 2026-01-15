@@ -16,3 +16,12 @@ Baš Čelik zahteva instalirane `ccid` i `opensc`/`pcscd` pakete. Nakon instalac
 sudo systemctl start pcscd
 sudo systemctl enable pcscd
 ```
+
+## Neoficijalna izdanja
+
+Neki od korisnika pakuju Baš Čelik za repozitorije paketa:
+
++ [bas-celik-bin](https://aur.archlinux.org/packages/bas-celik-bin) @ Arch User Repository
++ [bas-celik](https://aur.archlinux.org/packages/bas-celik) @ Arch User Repository
++ [bas-celik-cli-bin](https://aur.archlinux.org/packages/bas-celik-cli-bin) @ Arch User Repository
+
