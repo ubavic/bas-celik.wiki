@@ -34,4 +34,4 @@ Baš Čelik dozvoljava prijavu na ePoreze pomoću Smartbox moda.
 
 Luka Paunović je objavio prerađen [NexuAPR za macOS za MUP sertifikate](https://github.com/lukapaunovic/NexuAPR-MUP-macOS).
 
-Pogledati i [ePorezi na macOS](https://gist.github.com/grakic/9a850411c3b9294ff0c226e4f914be35) od Gorana Rakića. Videti poslednje informacije za najnoviji status. 
+Pogledati i [ePorezi na macOS](https://gist.github.com/grakic/9a850411c3b9294ff0c226e4f914be35) od Gorana Rakića. Videti poslednje komentare za najnoviji status. 
