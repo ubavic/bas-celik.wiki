@@ -1,1 +1,3 @@
 Generalne informacije o programu se nalaze na [početnoj stranici projekta](https://github.com/ubavic/bas-celik/). Ovaj wiki sadrži specifičnosti vezane za određena platforme, kartice, eksterne linkove, itd... 
+
+Za detaljne instrukcije o instalaciji Baš Čelika na različitim sistemima, pogledati [Vodič za korišćenje elektronskih dokumenata u Srbiji](https://ubavic.rs/e-documents/)
