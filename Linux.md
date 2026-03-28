@@ -17,6 +17,41 @@ sudo systemctl start pcscd
 sudo systemctl enable pcscd
 ```
 
+## Building form source on NixOS
+
+Nix shell by [nikola-malinovic-kosmoy](https://github.com/nikola-malinovic-kosmoy) ([#52](https://github.com/ubavic/bas-celik/issues/52))
+
+```nix
+{pkgs ? import <nixpkgs> {}}:
+pkgs.mkShell {
+  nativeBuildInputs = with pkgs; [
+    pkg-config
+    go
+    gcc
+  ];
+
+  buildInputs = with pkgs; [
+    xorg.libX11
+    xorg.libXcursor
+    xorg.libXrandr
+    xorg.libXinerama
+    xorg.libXi
+    xorg.libXext
+    xorg.libXxf86vm # <--- Add this line
+    libGL
+    pcsclite
+  ];
+
+  shellHook = ''
+    export PKG_CONFIG_PATH="${pkgs.pcsclite.out}/lib/pkgconfig:$PKG_CONFIG_PATH"
+  '';
+}
+```
+
+just run nix-shell and then follow the author's instructions.
+
+
+
 ## Neoficijalna izdanja
 
 Neki od korisnika pakuju Baš Čelik za repozitorije paketa:
