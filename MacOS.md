@@ -1,3 +1,7 @@
+## Detaljno macOS uputstvo
+
+Milan Stevanovic je detaljno opisao upotrebu na macOS-u https://gist.github.com/milanstevanovic/0c45d50713af150207382de751fd7bc9
+
 ## Izvršne datoteke za macOS
 
 macOS ne dozvoljava (jednostavno) pokretanje izvršnih datoteka koje nisu potpisane sa sertifikatom izdatog od Apple-a. Pri prvom pokretanju Baš Čelika, aplikacija neće biti pokrenuta, a pojaviće se upozorenje. U podešavanjima (_System Settings, Privacy & Security_) potrebno je dozvoliti pokretanje Baš Čelika (_Open Anyway_). [support.apple.com](https://support.apple.com/guide/mac-help/open-a-mac-app-from-an-unknown-developer-mh40616/mac)
