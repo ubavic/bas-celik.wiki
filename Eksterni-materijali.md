@@ -22,6 +22,7 @@
  + [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) open source PKCS11 modul za lične karte
  + [NexuAPR-MUP-macOS](https://github.com/lukapaunovic/NexuAPR-MUP-macOS) macOS verzija Nexu aplikacije prilagođena za rad sa MUP sertifikatima
 + [apr.gov.rs.Nexu](https://github.com/zastrixarundell/apr.gov.rs.Nexu) APR Nexu aplikacija upakovana u flatpak
++ [LibreCelik](https://github.com/LibreSCRS/LibreCelik) LibreCelik (Слободни Челик) is a free and open-source smart card reader for Linux and macOS.
 
 ## Drugi softver za pametne kartice
 
