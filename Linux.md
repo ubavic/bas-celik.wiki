@@ -60,3 +60,4 @@ Neki od korisnika pakuju Baš Čelik za repozitorije paketa:
 + [bas-celik](https://aur.archlinux.org/packages/bas-celik) @ Arch User Repository
 + [bas-celik-cli-bin](https://aur.archlinux.org/packages/bas-celik-cli-bin) @ Arch User Repository
 
++ [srb-id-pkcs11-git](https://aur.archlinux.org/packages/srb-id-pkcs11-git) @ Arch User Repository
