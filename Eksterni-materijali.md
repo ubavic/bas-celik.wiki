@@ -23,6 +23,7 @@
  + [NexuAPR-MUP-macOS](https://github.com/lukapaunovic/NexuAPR-MUP-macOS) macOS verzija Nexu aplikacije prilagođena za rad sa MUP sertifikatima
 + [apr.gov.rs.Nexu](https://github.com/zastrixarundell/apr.gov.rs.Nexu) APR Nexu aplikacija upakovana u flatpak
 + [LibreCelik](https://github.com/LibreSCRS/LibreCelik) LibreCelik (Слободни Челик) is a free and open-source smart card reader for Linux and macOS.
++ [epoxy](https://github.com/semyon2105/epoxy) SmartBox-compatible open source tool for signing ePorezi tax forms.
 
 ## Drugi softver za pametne kartice
 
