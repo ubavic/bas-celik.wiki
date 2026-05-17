@@ -1,16 +1,17 @@
+> [!IMPORTANT]
+> Step by step instrukcije za instalaciju su dostupne u [vodiču](https://ubavic.rs/e-documents/?usage=install-bas-celik&os=linux).
+
 ## Verzije
 
-Za Linux operativni sistem su dostupne verzije sa i bez grafičkog interfejsa. Verzija sa grafičkim interfejsom je dostupna u okviru datoteke `bas-celik.linux.amd64.tar.xz`. Verzija bez grafičkog interfejsa je dostupna kao izvršna datoteka `bas-celik-cli.linux.amd64`. Verzija sa grafičkim interfejsom podržava i opcije komandne linije.
+Za Linux operativni sistem su dostupne verzije sa i bez grafičkog interfejsa. Verzija bez grafičkog interfejsa je dostupna kao izvršna datoteka `bas-celik-cli.linux.amd64`. 
 
-## Instalacija
+Verzija sa grafičkim interfejsom je dostupna kao izvršna datoteka, ili kroz pakete Debian, Fedoru ili generičku distribuciju.
 
-Za verzije bez grafičkog interfejsa, dovoljno je preuzeti datoteku sa releases stranice, i omogućiti izvršavanje datoteke. Postupak je opisan na [*Exporting Data from a Serbian Residence Permit Card to PDF on Linux*](https://blog.rezvov.com/exporting-data-from-a-serbian-residence-permit-card-to-pdf-on-linux/)
-
-Verzija sa grafičkim interfejsom se distribuira kao `xz` arhiva unutar koje se nalazi izvršni fajl i desktop datoteke (ikonica itd). Za pokretanje programa je dovoljno raspakovati `xz` datoteku a zatim pokrenuti datoteku koja se nalazi u `usr/local/bin` direktorijumu unutar raspakovanog direktorijuma.
+Verzija sa grafičkim interfejsom podržava sve opcije komandne linije koje podržava verzija bez grafičkog interfejsa.
 
 ## Preduslovi
 
-Baš Čelik zahteva instalirane `ccid` i `opensc`/`pcscd` pakete. Nakon instalacije ovih paketa, neophodno je i pokrenuti `pcscd` servis:
+Baš Čelik zahteva instalirane `ccid` i `pcscd` pakete. Nakon instalacije ovih paketa, neophodno je i pokrenuti `pcscd` servis:
 
 ```
 sudo systemctl start pcscd
