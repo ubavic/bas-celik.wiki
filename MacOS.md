@@ -1,6 +1,8 @@
 ## Detaljno macOS uputstvo
 
-Milan Stevanovic je detaljno opisao upotrebu na macOS-u https://gist.github.com/milanstevanovic/0c45d50713af150207382de751fd7bc9
+Razni načini upotrebe na macOS-u su opisani u [vodiču](https://ubavic.rs/e-documents/?usage=read-id&os=mac)
+
+Takođe, Milan Stevanovic je detaljno opisao upotrebu na macOS-u https://gist.github.com/milanstevanovic/0c45d50713af150207382de751fd7bc9
 
 ## Izvršne datoteke za macOS
 
