@@ -24,6 +24,7 @@
 + [apr.gov.rs.Nexu](https://github.com/zastrixarundell/apr.gov.rs.Nexu) APR Nexu aplikacija upakovana u flatpak
 + [LibreCelik](https://github.com/LibreSCRS/LibreCelik) LibreCelik (Слободни Челик) is a free and open-source smart card reader for Linux and macOS.
 + [epoxy](https://github.com/semyon2105/epoxy) SmartBox-compatible open source tool for signing ePorezi tax forms.
++ [halcom-nexus-opensc](https://github.com/nice-tackle/halcom-nexus-opensc) OpenSC patch for Halcom
 
 ## Drugi softver za pametne kartice
 
