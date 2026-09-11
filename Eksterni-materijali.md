@@ -25,6 +25,7 @@
 + [LibreCelik](https://github.com/LibreSCRS/LibreCelik) LibreCelik (Слободни Челик) is a free and open-source smart card reader for Linux and macOS.
 + [epoxy](https://github.com/semyon2105/epoxy) SmartBox-compatible open source tool for signing ePorezi tax forms.
 + [halcom-nexus-opensc](https://github.com/nice-tackle/halcom-nexus-opensc) OpenSC patch for Halcom
++ [smartbox-licna-karta](https://github.com/vlazic/smartbox-licna-karta) support for eID in SmartBox on Linux
 
 ## Drugi softver za pametne kartice
 
