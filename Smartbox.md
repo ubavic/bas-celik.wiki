@@ -1,8 +1,8 @@
 Smartbox je Java aplikacija koja omogućuje logovanje na portal [ePorezi](https://eporezi.purs.gov.rs/user/login.html) uz pomoć sertifikata izdatog od strane Ministarstva unutrašnjih poslova, Pošte, Privredne komore Srbije, ili privatnih sertifikacionih tela (Halcom i E-Smart).
 
-Baš Čelik podržava simulaciju Smartboxa, funkcionišući na potpuno isti način kao i Smartbox: uz pomoć pkcs11 modula koje pruža sertifikaciono tela. PKCS11 modul je dinamička biblioteka (.dll ili .so datoteke) koja bilo kom programu omogućava jednostavnu komunikaciju sa kriptografskim tokenom.
+Baš Čelik podržava simulaciju Smartboxa, funkcionišući na potpuno isti način kao i Smartbox: uz pomoć PKCS#11 modula koje pruža sertifikaciono tela. PKCS#11 modul je dinamička biblioteka (.dll ili .so datoteke) koja bilo kom programu omogućava jednostavnu komunikaciju sa kriptografskim tokenom.
 
-Svaki izdavač tokena izdaje i pkcs11 modul za taj token. Bez PKCS11 modula koji je kompajliran za određeni sistem, token se ne može koristiti na tom sistemu. Dole je navedeno za koje operativne sisteme su dostupni koji moduli:
+Svaki izdavač tokena izdaje i PKCS#11 modul za taj token. Bez PKCS#11 modula koji je kompajliran za određeni sistem, token se ne može koristiti na tom sistemu. Dole je navedeno za koje operativne sisteme su dostupni koji moduli:
 
 |         | windows | linux | macos |
 |---------|---------|-------|-------|
@@ -12,9 +12,9 @@ Svaki izdavač tokena izdaje i pkcs11 modul za taj token. Bez PKCS11 modula koji
 | Halcom  | ✅      |      | ✅     |
 | E-smart | ✅      | ✅   | ✅     |
 
-🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) je (nezvaničan) PKCS11 modul otvorenog koda za MUP-ove sertifikate (sertifikate sa lične karte).
+🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) je nezvaničan PKCS#11 modul otvorenog koda za MUP i PKS sertifikate.
 
-Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanje do pkcs11 modula konfigurišu. Pri prvoj aktivaciji Smartbox moda u Baš Čeliku, ove putanje će biti postavljene na podrazumevane vrednosti, ali se mogu naknadno izmeniti.
+Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanje do PKCS#11 modula konfigurišu. Pri prvoj aktivaciji Smartbox moda u Baš Čeliku, ove putanje će biti postavljene na podrazumevane vrednosti, ali se mogu naknadno izmeniti.
 
 > [!CAUTION]
 > Baš Čelik je za sada testiran samo sa MUP-ovim sertifikatom. Kako je i navedeno u licenci programa, autor Baš Čelik programa ne pruža
