@@ -6,11 +6,11 @@ Svaki izdavač tokena izdaje i pkcs11 modul za taj token. Bez PKCS11 modula koji
 
 |         | windows | linux | macos |
 |---------|---------|-------|-------|
-| MUP     | ✅      | 🟨   | 🟨    |
-| PKS     | ✅      | 🟨?  | 🟨?   |
-| Pošta   | ✅      | ✅   | ✅    |
-| Halcom  | ✅      |       | ✅   |
-| E-smart | ✅      | ✅   | ✅    |
+| MUP     | ✅      | 🟨   | 🟨     |
+| PKS     | ✅      | 🟨   | 🟨     |
+| Pošta   | ✅      | ✅   | ✅     |
+| Halcom  | ✅      |      | ✅     |
+| E-smart | ✅      | ✅   | ✅     |
 
 🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) je (nezvaničan) PKCS11 modul otvorenog koda za MUP-ove sertifikate (sertifikate sa lične karte).
 
