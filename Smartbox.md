@@ -12,7 +12,8 @@ Svaki izdavač tokena izdaje i PKCS#11 modul za taj token. Bez PKCS#11 modula ko
 | Halcom  | ✅      |      | ✅     |
 | E-smart | ✅      | ✅   | ✅     |
 
-🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) je nezvaničan PKCS#11 modul otvorenog koda za MUP i PKS sertifikate.
+✅ Zvanična podrška
+🟨 Projekat [srb-id-pkcs11](https://github.com/ubavic/srb-id-pkcs11) 
 
 Za razliku od zvanične Smartbox aplikacije, Baš Čelik dozvoljava da se putanje do PKCS#11 modula konfigurišu. Pri prvoj aktivaciji Smartbox moda u Baš Čeliku, ove putanje će biti postavljene na podrazumevane vrednosti, ali se mogu naknadno izmeniti.
 
