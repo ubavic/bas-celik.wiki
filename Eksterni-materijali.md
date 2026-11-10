@@ -26,6 +26,7 @@
 + [epoxy](https://github.com/semyon2105/epoxy) SmartBox-compatible open source tool for signing ePorezi tax forms.
 + [halcom-nexus-opensc](https://github.com/nice-tackle/halcom-nexus-opensc) OpenSC patch for Halcom
 + [smartbox-licna-karta](https://github.com/vlazic/smartbox-licna-karta) support for eID in SmartBox on Linux
++ [SerbianEIDToken](https://github.com/nenadvulic/SerbianEIDToken) nezavisan modul za macOS zasnovan na CryptoTokenKit
 
 ## Drugi softver za pametne kartice
 
