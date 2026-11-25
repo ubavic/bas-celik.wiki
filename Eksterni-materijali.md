@@ -27,7 +27,8 @@
 + [halcom-nexus-opensc](https://github.com/nice-tackle/halcom-nexus-opensc) OpenSC patch for Halcom
 + [smartbox-licna-karta](https://github.com/vlazic/smartbox-licna-karta) support for eID in SmartBox on Linux
 + [SerbianEIDToken](https://github.com/nenadvulic/SerbianEIDToken) nezavisan modul za macOS zasnovan na CryptoTokenKit
-+ [SuperCelik](https://github.com/peregond/SuperCelik) reader for the Serbian eID card 
++ [SuperCelik](https://github.com/peregond/SuperCelik) reader for the Serbian eID card
++ [flutter_celik_api](https://github.com/aleksaelezovic/flutter_celik_api) A Flutter plugin for reading Serbian ID Cards
 
 ## Drugi softver za pametne kartice
 
