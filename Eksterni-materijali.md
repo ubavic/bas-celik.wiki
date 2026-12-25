@@ -29,6 +29,9 @@
 + [SerbianEIDToken](https://github.com/nenadvulic/SerbianEIDToken) nezavisan modul za macOS zasnovan na CryptoTokenKit
 + [SuperCelik](https://github.com/peregond/SuperCelik) reader for the Serbian eID card
 + [flutter_celik_api](https://github.com/aleksaelezovic/flutter_celik_api) A Flutter plugin for reading Serbian ID Cards
++ [steel](https://github.com/dusansimic/steel) Rust+GTK based document reader and smartbox replacement
++ [Chitach](https://github.com/vahidzekic/Chitach) Rust+Tauri based document reader and smartbox replacement
++ [ekarta](https://github.com/vladbabic/ekarta) macOS eID crypto provider 
 
 ## Drugi softver za pametne kartice
 
